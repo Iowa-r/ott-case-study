@@ -1,0 +1,11 @@
+pandas
+numpy
+requests
+python-dotenv
+google-play-scraper
+langdetect
+tqdm
+jupyter
+ipykernel
+matplotlib
+seaborn
